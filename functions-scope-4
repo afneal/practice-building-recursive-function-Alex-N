@@ -1,0 +1,9 @@
+
+function reverseString(input) {
+    if (input.length <=1) { //base case
+        return (input);
+    }
+    lastChar =  input[input.length -1] //recursive case,returns the last character [-1] in length of input
+    return lastChar + reverseString(input.substring(0,input.length-1));
+} //concatenates last character to remaining string minus the last character
+console.log(reverseString("hello"));
